@@ -12,6 +12,12 @@ I’m a Computer Engineering student at **York University**, expecting to finish
 - **[IT & QA](https://mavra44.github.io/?view=it-qa#experience)** — functional testing, investigation of recurring issues, and technical troubleshooting.
 - **[Customer Service](https://mavra44.github.io/?view=customer-service#experience)** — electronics support, digital orders, and customer communication at Walmart and OSL.
 
+## Experience
+
+**Software Engineering Intern · AI Training Data, DevSkiller (now SkillPanel)** · Oct–Dec 2024
+
+Tested AI-generated code for accuracy and functionality, developed evaluation guidelines, and reviewed user feedback to identify recurring issues. [View experience](https://mavra44.github.io/#exp-intern).
+
 ## Selected work
 
 | Project | What I did |
