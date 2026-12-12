@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="title desc">
+<title id="title">Mavra Muzmmal</title><desc id="desc">Computer Engineering, technical support, and software QA.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10252c"/><stop offset="1" stop-color="#123e3d"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8bcec5" stroke-opacity=".16"/></pattern></defs>
+<rect x="1" y="1" width="958" height="234" rx="20" fill="url(#bg)" stroke="#347873"/>
+<path d="M573 1h366a20 20 0 0 1 20 20v194a20 20 0 0 1-20 20H573z" fill="url(#grid)"/>
+<path d="M622 45h58l30 30h28m-132 43h132m-112 73h54l30-30h28m106-86h26l24-24h23m-73 67h70m-70 43h26l24 24h23" stroke="#7bd8c9" stroke-width="2" fill="none" stroke-linecap="round"/>
+<rect x="738" y="65" width="106" height="106" rx="16" fill="#16333a" stroke="#7bd8c9" stroke-width="3"/><rect x="759" y="86" width="64" height="64" rx="9" fill="#205052" stroke="#a1eddb"/>
+<circle cx="622" cy="45" r="5" fill="#f2c18f"/><circle cx="606" cy="118" r="5" fill="#f2c18f"/><circle cx="626" cy="191" r="5" fill="#f2c18f"/>
+<text x="49" y="57" fill="#9ee5d7" font-family="monospace" font-size="18" letter-spacing="2">YORK UNIVERSITY • COMPUTER ENGINEERING</text>
+<text x="47" y="121" fill="#f5fcfb" font-family="Arial,sans-serif" font-size="54" font-weight="700">Mavra Muzmmal</text>
+<text x="49" y="168" fill="#cce9e3" font-family="Arial,sans-serif" font-size="24">Technical Support · Software QA · FPGA</text>
+<text x="49" y="204" fill="#f2c18f" font-family="monospace" font-size="14" letter-spacing="1.8">TORONTO, CANADA</text>
+</svg>
