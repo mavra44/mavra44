@@ -1,21 +1,29 @@
-# Hi, I’m Mavra Muzmmal
+![Mavra Muzmmal · Computer Engineering, Technical Support and Software QA](./profile-banner.svg)
 
-Computer Engineering student at York University, expected April 2027. I build and test hardware and software, and I enjoy making technical problems easier for people to understand. My background includes FPGA verification, software testing, and customer-facing technology support at Walmart and OSL.
+# Hi, I’m Mavra
+
+I’m a Computer Engineering student at **York University**, expecting to finish in April 2027. I design and verify digital systems, test software for reliability, and help people troubleshoot technology in plain language.
 
 **[Portfolio](https://mavra44.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/mavra-muzmmal-055205209/)**
 
-## Project highlights
+### Find the work that fits your team
 
-| Project | My contribution |
-| --- | --- |
-| [ML-KEM FPGA memory subsystem](https://github.com/QREM-CORE/poly-mem-subsystem) | Designed banked dual-port RAM in SystemVerilog and wrote testbenches for address mapping, bank selection, and memory operations. |
-| [Raspberry Pi robotic arm scanner](https://mavra44.github.io/?view=engineering#project-robotics) | Built a Flask dashboard for live video and scan results, and integrated ArUco marker detection. The team recorded 50 completed scans. |
-| [YU Planner](https://github.com/hvpham-yorku/Group8_YUPlanner) | Helped build a course-planning web app and contributed REST APIs for courses, prerequisites, and user selections. |
+- **[Engineering](https://mavra44.github.io/?view=engineering#work)** — FPGA memory design, robotics, and embedded prototypes.
+- **[IT & QA](https://mavra44.github.io/?view=it-qa#experience)** — functional testing, investigation of recurring issues, and technical troubleshooting.
+- **[Customer Service](https://mavra44.github.io/?view=customer-service#experience)** — electronics support, digital orders, and customer communication at Walmart and OSL.
+
+## Selected work
+
+| Project | What I did |
+| :--- | :--- |
+| [ML-KEM FPGA memory subsystem](https://github.com/QREM-CORE/poly-mem-subsystem) | Designed a banked dual-port RAM subsystem in SystemVerilog and wrote tests for reads, writes, address mapping, and bank selection. |
+| [Raspberry Pi robotic arm scanner](https://mavra44.github.io/?view=engineering#project-robotics) | Built a Flask dashboard for live video and scan history and integrated ArUco marker detection. **Team result:** 50 completed scans. |
+| [YU Planner](https://github.com/hvpham-yorku/Group8_YUPlanner) | Contributed REST APIs to a team course-planning app for student selections, course data, and prerequisite checks. |
+
+The [full portfolio](https://mavra44.github.io/#work) includes 11 case studies, with my contribution and how we tested each project where applicable.
 
 ## Toolkit
 
-- **Hardware:** SystemVerilog, FPGA verification, ModelSim, Raspberry Pi, ESP32
-- **Software:** Python, Java, Flask, REST APIs, MySQL, Git, Linux
-- **Support and QA:** Troubleshooting, functional testing, evaluation guidelines, and clear documentation
-
-I’m open to engineering, technical support, and software QA opportunities. See the [role-specific portfolio views](https://mavra44.github.io/) for more projects and experience.
+- **Hardware and embedded:** SystemVerilog, FPGA verification, ModelSim, Raspberry Pi, ESP32
+- **Software and testing:** Python, Java, Flask, REST APIs, MySQL, Git, Linux
+- **Customer support:** Product troubleshooting, digital order support, and clear documentation
